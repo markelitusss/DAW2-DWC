@@ -4,9 +4,9 @@ const datosFilas = filas.map(fila => fila.children);
 const precios = [];
 let contadorFila = 0;
 
-for (i of datosFilas) {
+for (const i of datosFilas) {
     let contador = 1;
-    for (j of i) {
+    for (const j of i) {
         if (contador === 2) {
             precios.push(parseInt(j.textContent));
         }
